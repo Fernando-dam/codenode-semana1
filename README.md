@@ -223,5 +223,5 @@ git branch -M main
 git push -u origin main
 ```
 
-> 🔁 Reemplaza `TU_USUARIO` con tu nombre de usuario de GitHub.
+
 
