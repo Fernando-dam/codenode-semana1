@@ -1,6 +1,6 @@
 Codenode – Semana 1
 
-Proyecto de la **Semana 1** del curso Codenode.  
+Proyecto de la Semana 1 del curso Codenode.  
 Formulario de contacto con HTML semántico, CSS moderno, JavaScript de validación, PHP para procesamiento y MySQL para almacenamiento.
 
 Estructura del Proyecto
